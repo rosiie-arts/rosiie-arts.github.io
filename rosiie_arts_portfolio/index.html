@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rosiie Arts — an evolving collection of artwork, studies, and creative projects.">
+  <title>Rosiie Arts — Art Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Rosiie Arts home">
+      <span class="brand-mark" aria-hidden="true">✳</span>
+      <span>Rosiie Arts</span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#gallery">Gallery</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <p class="eyebrow">A PERSONAL ART ARCHIVE</p>
+      <h1>Art, collected<br><em>along the way.</em></h1>
+      <p class="hero-copy">A growing collection of images, ideas, studies, and things made with curiosity.</p>
+      <a class="text-link" href="#gallery">Explore the gallery <span aria-hidden="true">↗</span></a>
+      <div class="hero-note"><span>EST.</span> AN ONGOING PRACTICE</div>
+    </section>
+
+    <section class="gallery-section section-wrap" id="gallery">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SELECTED WORKS</p>
+          <h2>The Gallery</h2>
+        </div>
+        <p class="section-note">A collection in progress</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter artwork">
+        <button class="filter-btn active" data-filter="all">All works</button>
+        <button class="filter-btn" data-filter="digital">Digital art</button>
+        <button class="filter-btn" data-filter="traditional">Traditional art</button>
+        <button class="filter-btn" data-filter="studies">Studies & sketches</button>
+        <button class="filter-btn" data-filter="projects">Creative projects</button>
+      </div>
+
+      <div class="art-grid">
+        <article class="art-card" data-category="digital">
+          <div class="art-placeholder tone-one"><span>Artwork image</span></div>
+          <div class="art-caption"><div><h3>Artwork title</h3><p>Digital art · [Year]</p></div><span class="art-index">01</span></div>
+        </article>
+        <article class="art-card" data-category="traditional">
+          <div class="art-placeholder tone-two"><span>Artwork image</span></div>
+          <div class="art-caption"><div><h3>Artwork title</h3><p>Traditional art · [Year]</p></div><span class="art-index">02</span></div>
+        </article>
+        <article class="art-card" data-category="studies">
+          <div class="art-placeholder tone-three"><span>Artwork image</span></div>
+          <div class="art-caption"><div><h3>Study / sketch</h3><p>Studies & sketches · [Year]</p></div><span class="art-index">03</span></div>
+        </article>
+        <article class="art-card" data-category="projects">
+          <div class="art-placeholder tone-four"><span>Project image</span></div>
+          <div class="art-caption"><div><h3>Project title</h3><p>Creative project · [Year]</p></div><span class="art-index">04</span></div>
+        </article>
+        <article class="art-card" data-category="digital">
+          <div class="art-placeholder tone-five"><span>Artwork image</span></div>
+          <div class="art-caption"><div><h3>Artwork title</h3><p>Digital art · [Year]</p></div><span class="art-index">05</span></div>
+        </article>
+        <article class="art-card" data-category="studies">
+          <div class="art-placeholder tone-six"><span>Artwork image</span></div>
+          <div class="art-caption"><div><h3>Study / sketch</h3><p>Studies & sketches · [Year]</p></div><span class="art-index">06</span></div>
+        </article>
+      </div>
+      <p class="gallery-footnote">The archive is always growing. More works will be added over time.</p>
+    </section>
+
+    <section class="about-section section-wrap" id="about">
+      <p class="eyebrow">A LITTLE INTRODUCTION</p>
+      <div class="about-content">
+        <h2>About<br><em>the artist</em></h2>
+        <div>
+          <p>This space is a home for my creative practice: finished pieces, experiments, sketches, and projects that I want to keep and share.</p>
+          <p>I'm interested in exploring different materials, styles, and ideas. This portfolio will continue to evolve alongside the work.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact">
+      <p class="eyebrow">SAY HELLO</p>
+      <h2>Let's connect.</h2>
+      <p>For questions, collaborations, or just to say hello.</p>
+      <div class="contact-links">
+        <a href="mailto:YOUR_EMAIL_HERE">Email <span>↗</span></a>
+        <a href="https://www.instagram.com/gilchirosie.arts/" target="_blank" rel="noreferrer">Instagram <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#home">✳ &nbsp; Rosiie Arts</a>
+    <span>AN ONGOING ART ARCHIVE</span>
+    <span>© <span id="year"></span> Rosiie Arts</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
